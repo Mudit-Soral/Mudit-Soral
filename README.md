@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Mudit 👋
 
-<!--
-**Mudit-Soral/Mudit-Soral** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 👨‍💻 Aspiring Data Scientist 
+I am currently building my foundation in Data Science and Machine Learning. I enjoy solving problems with Python and working with data to find interesting patterns.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ My Toolbox
+- **Languages:** Python, SQL, C++
+- **Libraries:** Pandas, NumPy, Matplotlib
+- **Tools:** Jupyter Notebooks, Git, VS Code
+
+---
+
+### 📊 GitHub Activity
+![Mudit's Stats](https://github-readme-stats.vercel.app/api?username=Mudit-Soral&show_icons=true&theme=dracula)
+
+---
+
+### 📫 Let's Connect
+- **LinkedIn:** [in/mudit-soral](https://www.linkedin.com/in/mudit-soral/)
+- **Email:** muditsoral@gmail.com
+
+---
+*"The goal is to turn data into information, and information into insight."*
